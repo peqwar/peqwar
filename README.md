@@ -12,11 +12,11 @@ I turn messy, multi-source data into platforms people can trust, and I build sma
 
 | Project | What it is | Stack |
 |---|---|---|
-| **RunPlanner** (private repo) | A running coach that drafts weekly plans with Claude, validates them in code, takes feedback over Telegram and syncs sessions to Garmin | Python, Claude API, Supabase, Docker, Google Cloud |
-| **The Menu** (private repo) | A Telegram bot that turns recipe links and text into structured recipes, weekly menus and a shopping list, with an evaluation CLI for the extraction | Python, Gemini, Pydantic, Postgres, Docker |
-| [**Splitsy**](https://github.com/peqwar/splitsy) | Shared expenses tracker for two, with a live "who owes whom" balance | FastAPI, PWA, TypeScript, PostgreSQL, Docker |
-| [**Agent Relay**](https://github.com/peqwar/agent-relay) | AI Dev Tools Zoomcamp homework: containerizing and deploying a task queue for agents | FastAPI, PostgreSQL, Docker Compose, kind, CI |
-| [**RunPlanner Connect**](https://github.com/peqwar/runplanner-connect) | Telegram mini app that encrypts Garmin credentials on the phone before sending them to the RunPlanner bot | HTML, Web Crypto |
+| **RunPlanner** (private repo) | A coach that never sleeps, but does tell me to. It drafts weekly plans with Claude, validates them in code, takes feedback over Telegram and syncs sessions to Garmin | Python, Claude API, Supabase, Docker, Google Cloud |
+| **The Menu** (private repo) | Ends the weekly *what do we eat?* debate. A Telegram bot that turns recipe links and text into structured recipes, weekly menus and a shopping list, with an evaluation CLI for the extraction | Python, Gemini, Pydantic, Postgres, Docker |
+| [**Splitsy**](https://github.com/peqwar/splitsy) | Keeps the peace over who owes whom: a shared expenses tracker for two, with a live "who owes whom" balance | FastAPI, PWA, TypeScript, PostgreSQL, Docker |
+| [**Agent Relay**](https://github.com/peqwar/agent-relay) | Passes tasks between agents so they don't have to talk. AI Dev Tools Zoomcamp homework: containerizing and deploying a task queue for agents | FastAPI, PostgreSQL, Docker Compose, kind, CI |
+| [**RunPlanner Connect**](https://github.com/peqwar/runplanner-connect) | Your Garmin password stays your secret. A Telegram mini app that encrypts Garmin credentials on the phone before sending them to the RunPlanner bot | HTML, Web Crypto |
 
 Earlier data work: [EasyCart case study](https://github.com/peqwar/easycart_project) · [#8WeekSQLChallenge](https://github.com/peqwar/sql_challenge) · [TripleTen data science projects](https://github.com/peqwar/yandex-tripleten-projects)
 
@@ -29,7 +29,12 @@ Earlier data work: [EasyCart case study](https://github.com/peqwar/easycart_proj
 
 ## Off the keyboard
 
-🏔️ Mountains and trail running with my husky, Kiru.
+🐺 **Chief Morale Officer:** Kiru, husky<br>
+🏔️ **Training altitude:** 2,850 m
+
+<p align="center">
+  <img src="assets/kiru.gif" alt="Kiru, a husky, panting on a mountain trail above the clouds" width="480">
+</p>
 
 ## Get in touch
 
