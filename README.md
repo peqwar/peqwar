@@ -1,24 +1,38 @@
-<h1 align="center">Hi 👋, I'm Andres Guerrero</h1>
-<h3 align="center">Passionate engineer and data science aspirant</h3>
+# Hi 👋, I'm Andrés Guerrero
 
-- ⛈️ Currently working in an **ecommerce company**
+**Data Product Owner · Data platforms & modeling · Applied AI** | Quito, Ecuador
 
-- 🌱 I’m learning **to create DNNs using Tensorflow for age recognition**
+I turn messy, multi-source data into platforms people can trust, and I build small tools when a problem needs one.
 
-- 🏭 I've done research on air emissions and water quality [https://www.researchgate.net/profile/Christian-Guerrero-4/research](https://www.researchgate.net/profile/Christian-Guerrero-4/research)
+- 🧭 Most recently Product Owner & Data Solution Architect at **Earthworm Foundation** (2024–2026), managing a PostgreSQL platform for supply chain, grievance and deforestation-monitoring data, and working with the external team that developed it
+- 🌱 Now focused on **LLMs, RAG, agents and process automation** (postgraduate studies in Applied AI)
+- 🔎 Open to **remote** roles in data and applied AI
 
-- 📫 How to reach me **peqwar@gmail.com**
+## What I'm building
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/peqwar/](https://www.linkedin.com/in/peqwar/)
+| Project | What it is | Stack |
+|---|---|---|
+| **RunPlanner** (private repo) | A running coach that drafts weekly plans with Claude, validates them in code, takes feedback over Telegram and syncs sessions to Garmin | Python, Claude API, Supabase, Docker, Google Cloud |
+| **The Menu** (private repo) | A Telegram bot that turns recipe links and text into structured recipes, weekly menus and a shopping list, with an evaluation CLI for the extraction | Python, Gemini, Pydantic, Postgres, Docker |
+| [**Splitsy**](https://github.com/peqwar/splitsy) | Shared expenses tracker for two, with a live "who owes whom" balance | FastAPI, PWA, TypeScript, PostgreSQL, Docker |
+| [**Agent Relay**](https://github.com/peqwar/agent-relay) | AI Dev Tools Zoomcamp homework: containerizing and deploying a task queue for agents | FastAPI, PostgreSQL, Docker Compose, kind, CI |
+| [**RunPlanner Connect**](https://github.com/peqwar/runplanner-connect) | Telegram mini app that encrypts Garmin credentials on the phone before sending them to the RunPlanner bot | HTML, Web Crypto |
 
-- 🗻 Fun fact **I like to climb mountains**
+Earlier data work: [EasyCart case study](https://github.com/peqwar/easycart_project) · [#8WeekSQLChallenge](https://github.com/peqwar/sql_challenge) · [TripleTen data science projects](https://github.com/peqwar/yandex-tripleten-projects)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/peqwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="peqwar" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/peqwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="peqwar" height="30" width="40" /></a>
-<a href="https://instagram.com/peqwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="peqwar" height="30" width="40" /></a>
-</p>
+## Toolbox
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+- **Data & BI:** SQL (PostgreSQL, BigQuery), Python (pandas, NumPy), Tableau, Power BI, Looker
+- **AI & automation:** Claude, Gemini and OpenAI APIs, RAG with pgvector, AI agents, n8n, Claude Code
+- **Product & delivery:** requirements, vendor and stakeholder coordination, acceptance testing, documentation
+- **Engineering:** Git and GitHub, Docker, FastAPI, Supabase
+
+## Background
+
+Environmental Engineer (Universidad San Francisco de Quito) who moved into data. I've done [research on air emissions and water quality](https://www.researchgate.net/profile/Christian-Guerrero-4/research).
+
+🏔️ Off the keyboard: mountains and trail running with my husky, Kiru.
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/peqwar/) · [X](https://twitter.com/peqwar) · [Instagram](https://instagram.com/peqwar) · [peqwar@gmail.com](mailto:peqwar@gmail.com)
