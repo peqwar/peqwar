@@ -27,12 +27,10 @@ Earlier data work: [EasyCart case study](https://github.com/peqwar/easycart_proj
 - **Product & delivery:** requirements, vendor and stakeholder coordination, acceptance testing, documentation
 - **Engineering:** Git and GitHub, Docker, FastAPI, Supabase
 
-## Background
+## Off the keyboard
 
-Environmental Engineer (Universidad San Francisco de Quito) who moved into data. I've done [research on air emissions and water quality](https://www.researchgate.net/profile/Christian-Guerrero-4/research).
-
-🏔️ Off the keyboard: mountains and trail running with my husky, Kiru.
+🏔️ Mountains and trail running with my husky, Kiru.
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/peqwar/) · [X](https://twitter.com/peqwar) · [Instagram](https://instagram.com/peqwar) · [peqwar@gmail.com](mailto:peqwar@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/peqwar/) · [X](https://twitter.com/peqwar) · [peqwar@gmail.com](mailto:peqwar@gmail.com)
